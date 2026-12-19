@@ -1,0 +1,356 @@
+[
+ {
+  "kode": "K1",
+  "deskripsi": "Mati total, Senin 10.00, anggaran 300 rb",
+  "kategori": "Hardware_Berat",
+  "aturan": [
+   "R01",
+   "R04",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R18"
+  ],
+  "kandidat": [
+   "Multitech Computer"
+  ],
+  "tujuan": [
+   "N02"
+  ],
+  "status": "ADA_REKOMENDASI",
+  "harapan_kandidat": [
+   "Multitech Computer"
+  ],
+  "harapan_tujuan": [
+   "N02"
+  ],
+  "harapan_status": "ADA_REKOMENDASI",
+  "lulus": true,
+  "dicoret": {
+   "RNY Computer": "tidak melayani kategori ini",
+   "ISC COM": "tidak menyatakan menerima perbaikan IC/motherboard",
+   "Service Komputer dan Laptop": "tidak menyatakan menerima perbaikan IC/motherboard"
+  },
+  "catatan": []
+ },
+ {
+  "kode": "K2",
+  "deskripsi": "Mati total, anggaran 40 rb (di bawah biaya minimum)",
+  "kategori": "Hardware_Berat",
+  "aturan": [
+   "R01",
+   "R04",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R17",
+   "R19"
+  ],
+  "kandidat": [],
+  "tujuan": [],
+  "status": "TIDAK_ADA_GERAI",
+  "harapan_kandidat": [],
+  "harapan_tujuan": [],
+  "harapan_status": "TIDAK_ADA_GERAI",
+  "lulus": true,
+  "dicoret": {
+   "ISC COM": "biaya minimum Rp150.000 melebihi anggaran",
+   "Multitech Computer": "biaya minimum Rp50.000 melebihi anggaran",
+   "RNY Computer": "tidak melayani kategori ini",
+   "Service Komputer dan Laptop": "biaya minimum Rp50.000 melebihi anggaran"
+  },
+  "catatan": []
+ },
+ {
+  "kode": "K3",
+  "deskripsi": "Mati total, Senin 19.48 (lewat jam tutup dengan margin)",
+  "kategori": "Hardware_Berat",
+  "aturan": [
+   "R01",
+   "R04",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R17",
+   "R19"
+  ],
+  "kandidat": [],
+  "tujuan": [],
+  "status": "TIDAK_ADA_GERAI",
+  "harapan_kandidat": [],
+  "harapan_tujuan": [],
+  "harapan_status": "TIDAK_ADA_GERAI",
+  "lulus": true,
+  "dicoret": {
+   "ISC COM": "tutup pada saat tiba (Senin, 19.80)",
+   "Multitech Computer": "tutup pada saat tiba (Senin, 19.80)",
+   "RNY Computer": "tutup pada saat tiba (Senin, 19.80)",
+   "Service Komputer dan Laptop": "tutup pada saat tiba (Senin, 19.80)"
+  },
+  "catatan": []
+ },
+ {
+  "kode": "K4",
+  "deskripsi": "Instal ulang, Minggu 10.30, anggaran 200 rb",
+  "kategori": "Software_OS",
+  "aturan": [
+   "R03",
+   "R06",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R16",
+   "R18",
+   "R20"
+  ],
+  "kandidat": [
+   "ISC COM",
+   "Multitech Computer",
+   "Service Komputer dan Laptop"
+  ],
+  "tujuan": [
+   "N02",
+   "N04"
+  ],
+  "status": "ADA_REKOMENDASI",
+  "harapan_kandidat": [
+   "ISC COM",
+   "Multitech Computer",
+   "Service Komputer dan Laptop"
+  ],
+  "harapan_tujuan": [
+   "N02",
+   "N04"
+  ],
+  "harapan_status": "ADA_REKOMENDASI",
+  "lulus": true,
+  "dicoret": {
+   "RNY Computer": "servis hari Minggu terbatas"
+  },
+  "catatan": [
+   "Multitech Computer"
+  ]
+ },
+ {
+  "kode": "K5",
+  "deskripsi": "Keyboard rusak mendesak, Jumat 14.00, anggaran 400 rb",
+  "kategori": "Ganti_Komponen",
+  "aturan": [
+   "R02",
+   "R05",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R15",
+   "R18"
+  ],
+  "kandidat": [
+   "RNY Computer"
+  ],
+  "tujuan": [
+   "N03"
+  ],
+  "status": "ADA_REKOMENDASI",
+  "harapan_kandidat": [
+   "RNY Computer"
+  ],
+  "harapan_tujuan": [
+   "N03"
+  ],
+  "harapan_status": "ADA_REKOMENDASI",
+  "lulus": true,
+  "dicoret": {
+   "ISC COM": "stok suku cadang hanya sebagian",
+   "Multitech Computer": "stok suku cadang hanya sebagian",
+   "Service Komputer dan Laptop": "stok suku cadang hanya sebagian"
+  },
+  "catatan": []
+ },
+ {
+  "kode": "K6",
+  "deskripsi": "SSD tidak terbaca, Jumat 10.00, anggaran 130 rb",
+  "kategori": "Ganti_Komponen",
+  "aturan": [
+   "R02",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R18"
+  ],
+  "kandidat": [
+   "Multitech Computer",
+   "Service Komputer dan Laptop"
+  ],
+  "tujuan": [
+   "N02",
+   "N04"
+  ],
+  "status": "ADA_REKOMENDASI",
+  "harapan_kandidat": [
+   "Multitech Computer",
+   "Service Komputer dan Laptop"
+  ],
+  "harapan_tujuan": [
+   "N02",
+   "N04"
+  ],
+  "harapan_status": "ADA_REKOMENDASI",
+  "lulus": true,
+  "dicoret": {
+   "ISC COM": "tutup pada saat tiba (Jumat, 10.00)",
+   "RNY Computer": "biaya minimum Rp150.000 melebihi anggaran"
+  },
+  "catatan": []
+ },
+ {
+  "kode": "K7",
+  "deskripsi": "Blue screen, Sabtu 15.48, anggaran 90 rb",
+  "kategori": "Software_OS",
+  "aturan": [
+   "R03",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R18"
+  ],
+  "kandidat": [
+   "Multitech Computer",
+   "Service Komputer dan Laptop"
+  ],
+  "tujuan": [
+   "N02",
+   "N04"
+  ],
+  "status": "ADA_REKOMENDASI",
+  "harapan_kandidat": [
+   "Multitech Computer",
+   "Service Komputer dan Laptop"
+  ],
+  "harapan_tujuan": [
+   "N02",
+   "N04"
+  ],
+  "harapan_status": "ADA_REKOMENDASI",
+  "lulus": true,
+  "dicoret": {
+   "ISC COM": "tutup pada saat tiba (Sabtu, 15.80)",
+   "RNY Computer": "biaya minimum Rp100.000 melebihi anggaran"
+  },
+  "catatan": []
+ },
+ {
+  "kode": "K8",
+  "deskripsi": "Layar blank mendesak, Rabu 12.00, anggaran 100 rb",
+  "kategori": "Hardware_Berat",
+  "aturan": [
+   "R01",
+   "R04",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R18"
+  ],
+  "kandidat": [
+   "Multitech Computer"
+  ],
+  "tujuan": [
+   "N02"
+  ],
+  "status": "ADA_REKOMENDASI",
+  "harapan_kandidat": [
+   "Multitech Computer"
+  ],
+  "harapan_tujuan": [
+   "N02"
+  ],
+  "harapan_status": "ADA_REKOMENDASI",
+  "lulus": true,
+  "dicoret": {
+   "ISC COM": "biaya minimum Rp150.000 melebihi anggaran",
+   "RNY Computer": "tidak melayani kategori ini",
+   "Service Komputer dan Laptop": "tidak menyatakan menerima perbaikan IC/motherboard"
+  },
+  "catatan": []
+ },
+ {
+  "kode": "K9",
+  "deskripsi": "Keyboard rusak mendesak, Minggu 11.00, anggaran 400 rb",
+  "kategori": "Ganti_Komponen",
+  "aturan": [
+   "R02",
+   "R05",
+   "R06",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R15",
+   "R16",
+   "R19"
+  ],
+  "kandidat": [],
+  "tujuan": [],
+  "status": "TIDAK_ADA_GERAI",
+  "harapan_kandidat": [],
+  "harapan_tujuan": [],
+  "harapan_status": "TIDAK_ADA_GERAI",
+  "lulus": true,
+  "dicoret": {
+   "ISC COM": "stok suku cadang hanya sebagian",
+   "Multitech Computer": "stok suku cadang hanya sebagian",
+   "Service Komputer dan Laptop": "stok suku cadang hanya sebagian",
+   "RNY Computer": "servis hari Minggu terbatas"
+  },
+  "catatan": []
+ },
+ {
+  "kode": "K10",
+  "deskripsi": "Mati total, Senin 08.00 (Multitech belum buka, hanya gerai pengecekan awal yang buka)",
+  "kategori": "Hardware_Berat",
+  "aturan": [
+   "R01",
+   "R04",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R17",
+   "R18"
+  ],
+  "kandidat": [
+   "Service Komputer dan Laptop"
+  ],
+  "tujuan": [
+   "N04"
+  ],
+  "status": "ADA_REKOMENDASI",
+  "harapan_kandidat": [
+   "Service Komputer dan Laptop"
+  ],
+  "harapan_tujuan": [
+   "N04"
+  ],
+  "harapan_status": "ADA_REKOMENDASI",
+  "lulus": true,
+  "dicoret": {
+   "ISC COM": "tutup pada saat tiba (Senin, 8.00)",
+   "Multitech Computer": "tutup pada saat tiba (Senin, 8.00)",
+   "RNY Computer": "tutup pada saat tiba (Senin, 8.00)",
+   "Service Komputer dan Laptop": "tidak menyatakan menerima perbaikan IC/motherboard"
+  },
+  "catatan": []
+ }
+]

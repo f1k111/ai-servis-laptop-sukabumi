@@ -1,0 +1,564 @@
+{
+ "S1": {
+  "fakta": {
+   "gejala": "mati_total",
+   "hari": "Senin",
+   "jam": 10.0,
+   "anggaran": 300000,
+   "butuh_cepat": false,
+   "cuaca": "Cerah",
+   "lalu_lintas": "Normal",
+   "ruas_ditutup": []
+  },
+  "kandidat": [
+   "Multitech Computer"
+  ],
+  "dicoret": {
+   "RNY Computer": "tidak melayani kategori ini",
+   "ISC COM": "tidak menyatakan menerima perbaikan IC/motherboard",
+   "Service Komputer dan Laptop": "tidak menyatakan menerima perbaikan IC/motherboard"
+  },
+  "tujuan": [
+   "N02"
+  ],
+  "status": "ADA_REKOMENDASI",
+  "aturan": [
+   "R01",
+   "R04",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R18"
+  ],
+  "kategori": "Hardware_Berat",
+  "faktor_hujan": 1.0,
+  "faktor_padat": 1.0,
+  "ruas_hapus": [],
+  "catatan": [],
+  "cadangan": false,
+  "hasil": [
+   {
+    "algoritma": "BFS",
+    "jalur": [
+     "N01",
+     "N28",
+     "N26",
+     "N23",
+     "N25",
+     "N24",
+     "N22",
+     "N02"
+    ],
+    "jalan": [
+     "Jl. R. Syamsudin, S.H",
+     "Jl. Ir. H. Juanda",
+     "Jl. Ir. H. Juanda",
+     "Jl. RE. Martadinata",
+     "Jl. Zainal Zakse",
+     "Jl. Zainal Zakse",
+     "Jl. Jenderal A. Yani"
+    ],
+    "jarak_m": 1095.8,
+    "menit": 2.519,
+    "diekspansi": 19,
+    "dibangkitkan": 22,
+    "frontier_maks": 5,
+    "waktu_ms": 0.0071
+   },
+   {
+    "algoritma": "UCS",
+    "jalur": [
+     "N01",
+     "N28",
+     "N26",
+     "N23",
+     "N25",
+     "N24",
+     "N22",
+     "N02"
+    ],
+    "jalan": [
+     "Jl. R. Syamsudin, S.H",
+     "Jl. Ir. H. Juanda",
+     "Jl. Ir. H. Juanda",
+     "Jl. RE. Martadinata",
+     "Jl. Zainal Zakse",
+     "Jl. Zainal Zakse",
+     "Jl. Jenderal A. Yani"
+    ],
+    "jarak_m": 1095.8,
+    "menit": 2.519,
+    "diekspansi": 24,
+    "dibangkitkan": 26,
+    "frontier_maks": 6,
+    "waktu_ms": 0.0139
+   },
+   {
+    "algoritma": "A*",
+    "jalur": [
+     "N01",
+     "N28",
+     "N26",
+     "N23",
+     "N25",
+     "N24",
+     "N22",
+     "N02"
+    ],
+    "jalan": [
+     "Jl. R. Syamsudin, S.H",
+     "Jl. Ir. H. Juanda",
+     "Jl. Ir. H. Juanda",
+     "Jl. RE. Martadinata",
+     "Jl. Zainal Zakse",
+     "Jl. Zainal Zakse",
+     "Jl. Jenderal A. Yani"
+    ],
+    "jarak_m": 1095.8,
+    "menit": 2.519,
+    "diekspansi": 16,
+    "dibangkitkan": 21,
+    "frontier_maks": 6,
+    "waktu_ms": 0.0318
+   }
+  ]
+ },
+ "S2": {
+  "fakta": {
+   "gejala": "instal_ulang",
+   "hari": "Selasa",
+   "jam": 14.0,
+   "anggaran": 90000,
+   "butuh_cepat": false,
+   "cuaca": "Cerah",
+   "lalu_lintas": "Jam_Sibuk",
+   "ruas_ditutup": []
+  },
+  "kandidat": [
+   "Multitech Computer",
+   "Service Komputer dan Laptop"
+  ],
+  "dicoret": {
+   "ISC COM": "biaya minimum Rp100.000 melebihi anggaran",
+   "RNY Computer": "biaya minimum Rp100.000 melebihi anggaran"
+  },
+  "tujuan": [
+   "N02",
+   "N04"
+  ],
+  "status": "ADA_REKOMENDASI",
+  "aturan": [
+   "R03",
+   "R07",
+   "R11",
+   "R12",
+   "R13",
+   "R18"
+  ],
+  "kategori": "Software_OS",
+  "faktor_hujan": 1.0,
+  "faktor_padat": 1.6,
+  "ruas_hapus": [],
+  "catatan": [],
+  "cadangan": false,
+  "hasil": [
+   {
+    "algoritma": "BFS",
+    "jalur": [
+     "N01",
+     "N28",
+     "N26",
+     "N23",
+     "N25",
+     "N24",
+     "N22",
+     "N02"
+    ],
+    "jalan": [
+     "Jl. R. Syamsudin, S.H",
+     "Jl. Ir. H. Juanda",
+     "Jl. Ir. H. Juanda",
+     "Jl. RE. Martadinata",
+     "Jl. Zainal Zakse",
+     "Jl. Zainal Zakse",
+     "Jl. Jenderal A. Yani"
+    ],
+    "jarak_m": 1095.8,
+    "menit": 3.239,
+    "diekspansi": 19,
+    "dibangkitkan": 22,
+    "frontier_maks": 5,
+    "waktu_ms": 0.0069
+   },
+   {
+    "algoritma": "UCS",
+    "jalur": [
+     "N01",
+     "N28",
+     "N26",
+     "N23",
+     "N25",
+     "N24",
+     "N22",
+     "N02"
+    ],
+    "jalan": [
+     "Jl. R. Syamsudin, S.H",
+     "Jl. Ir. H. Juanda",
+     "Jl. Ir. H. Juanda",
+     "Jl. RE. Martadinata",
+     "Jl. Zainal Zakse",
+     "Jl. Zainal Zakse",
+     "Jl. Jenderal A. Yani"
+    ],
+    "jarak_m": 1095.8,
+    "menit": 3.239,
+    "diekspansi": 24,
+    "dibangkitkan": 26,
+    "frontier_maks": 7,
+    "waktu_ms": 0.0141
+   },
+   {
+    "algoritma": "A*",
+    "jalur": [
+     "N01",
+     "N28",
+     "N26",
+     "N23",
+     "N25",
+     "N24",
+     "N22",
+     "N02"
+    ],
+    "jalan": [
+     "Jl. R. Syamsudin, S.H",
+     "Jl. Ir. H. Juanda",
+     "Jl. Ir. H. Juanda",
+     "Jl. RE. Martadinata",
+     "Jl. Zainal Zakse",
+     "Jl. Zainal Zakse",
+     "Jl. Jenderal A. Yani"
+    ],
+    "jarak_m": 1095.8,
+    "menit": 3.239,
+    "diekspansi": 21,
+    "dibangkitkan": 26,
+    "frontier_maks": 7,
+    "waktu_ms": 0.0533
+   }
+  ]
+ },
+ "S3": {
+  "fakta": {
+   "gejala": "keyboard_rusak",
+   "hari": "Sabtu",
+   "jam": 11.0,
+   "anggaran": 400000,
+   "butuh_cepat": true,
+   "cuaca": "Hujan_Deras",
+   "lalu_lintas": "Jam_Sibuk",
+   "ruas_ditutup": []
+  },
+  "kandidat": [
+   "RNY Computer"
+  ],
+  "dicoret": {
+   "ISC COM": "stok suku cadang hanya sebagian",
+   "Multitech Computer": "stok suku cadang hanya sebagian",
+   "Service Komputer dan Laptop": "stok suku cadang hanya sebagian"
+  },
+  "tujuan": [
+   "N03"
+  ],
+  "status": "ADA_REKOMENDASI",
+  "aturan": [
+   "R02",
+   "R05",
+   "R07",
+   "R08",
+   "R11",
+   "R12",
+   "R13",
+   "R15",
+   "R18"
+  ],
+  "kategori": "Ganti_Komponen",
+  "faktor_hujan": 1.3,
+  "faktor_padat": 1.6,
+  "ruas_hapus": [],
+  "catatan": [],
+  "cadangan": false,
+  "hasil": [
+   {
+    "algoritma": "BFS",
+    "jalur": [
+     "N01",
+     "N28",
+     "N26",
+     "N23",
+     "N25",
+     "N24",
+     "N22",
+     "N32",
+     "N33",
+     "N04",
+     "N03"
+    ],
+    "jalan": [
+     "Jl. R. Syamsudin, S.H",
+     "Jl. Ir. H. Juanda",
+     "Jl. Ir. H. Juanda",
+     "Jl. RE. Martadinata",
+     "Jl. Zainal Zakse",
+     "Jl. Zainal Zakse",
+     "Jl. Stasiun Timur",
+     "Jl. Otto Iskandardinata",
+     "Jl. Otto Iskandardinata",
+     "Jl. Otto Iskandardinata"
+    ],
+    "jarak_m": 2012.8,
+    "menit": 6.555,
+    "diekspansi": 32,
+    "dibangkitkan": 34,
+    "frontier_maks": 5,
+    "waktu_ms": 0.0103
+   },
+   {
+    "algoritma": "UCS",
+    "jalur": [
+     "N01",
+     "N28",
+     "N26",
+     "N23",
+     "N25",
+     "N24",
+     "N22",
+     "N32",
+     "N33",
+     "N04",
+     "N03"
+    ],
+    "jalan": [
+     "Jl. R. Syamsudin, S.H",
+     "Jl. Ir. H. Juanda",
+     "Jl. Ir. H. Juanda",
+     "Jl. RE. Martadinata",
+     "Jl. Zainal Zakse",
+     "Jl. Zainal Zakse",
+     "Jl. Stasiun Timur",
+     "Jl. Otto Iskandardinata",
+     "Jl. Otto Iskandardinata",
+     "Jl. Otto Iskandardinata"
+    ],
+    "jarak_m": 2012.8,
+    "menit": 6.555,
+    "diekspansi": 35,
+    "dibangkitkan": 35,
+    "frontier_maks": 7,
+    "waktu_ms": 0.019
+   },
+   {
+    "algoritma": "A*",
+    "jalur": [
+     "N01",
+     "N28",
+     "N26",
+     "N23",
+     "N25",
+     "N24",
+     "N22",
+     "N32",
+     "N33",
+     "N04",
+     "N03"
+    ],
+    "jalan": [
+     "Jl. R. Syamsudin, S.H",
+     "Jl. Ir. H. Juanda",
+     "Jl. Ir. H. Juanda",
+     "Jl. RE. Martadinata",
+     "Jl. Zainal Zakse",
+     "Jl. Zainal Zakse",
+     "Jl. Stasiun Timur",
+     "Jl. Otto Iskandardinata",
+     "Jl. Otto Iskandardinata",
+     "Jl. Otto Iskandardinata"
+    ],
+    "jarak_m": 2012.8,
+    "menit": 6.555,
+    "diekspansi": 33,
+    "dibangkitkan": 36,
+    "frontier_maks": 8,
+    "waktu_ms": 0.0539
+   }
+  ]
+ },
+ "S4": {
+  "fakta": {
+   "gejala": "instal_ulang",
+   "hari": "Rabu",
+   "jam": 10.5,
+   "anggaran": 150000,
+   "butuh_cepat": false,
+   "cuaca": "Cerah",
+   "lalu_lintas": "Normal",
+   "ruas_ditutup": [
+    "Ir. H. Juanda"
+   ]
+  },
+  "kandidat": [
+   "ISC COM",
+   "Multitech Computer",
+   "RNY Computer",
+   "Service Komputer dan Laptop"
+  ],
+  "dicoret": {},
+  "tujuan": [
+   "N02",
+   "N03",
+   "N04"
+  ],
+  "status": "ADA_REKOMENDASI",
+  "aturan": [
+   "R03",
+   "R09",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R18"
+  ],
+  "kategori": "Software_OS",
+  "faktor_hujan": 1.0,
+  "faktor_padat": 1.0,
+  "ruas_hapus": [
+   "Ir. H. Juanda"
+  ],
+  "catatan": [],
+  "cadangan": false,
+  "hasil": [
+   {
+    "algoritma": "BFS",
+    "jalur": [
+     "N01",
+     "N28",
+     "N27",
+     "N19",
+     "N18",
+     "N13",
+     "N14",
+     "N17",
+     "N21",
+     "N23",
+     "N25",
+     "N24",
+     "N22",
+     "N02"
+    ],
+    "jalan": [
+     "Jl. R. Syamsudin, S.H",
+     "Jl. R. Syamsudin, S.H",
+     "Jl. R. Syamsudin, S.H",
+     "(tanpa nama)",
+     "(tanpa nama)",
+     "(tanpa nama)",
+     "Jl. RE. Martadinata",
+     "Jl. RE. Martadinata",
+     "Jl. RE. Martadinata",
+     "Jl. RE. Martadinata",
+     "Jl. Zainal Zakse",
+     "Jl. Zainal Zakse",
+     "Jl. Jenderal A. Yani"
+    ],
+    "jarak_m": 1802.1,
+    "menit": 3.924,
+    "diekspansi": 27,
+    "dibangkitkan": 28,
+    "frontier_maks": 4,
+    "waktu_ms": 0.0099
+   },
+   {
+    "algoritma": "UCS",
+    "jalur": [
+     "N01",
+     "N28",
+     "N27",
+     "N19",
+     "N18",
+     "N13",
+     "N14",
+     "N17",
+     "N21",
+     "N23",
+     "N25",
+     "N24",
+     "N22",
+     "N02"
+    ],
+    "jalan": [
+     "Jl. R. Syamsudin, S.H",
+     "Jl. R. Syamsudin, S.H",
+     "Jl. R. Syamsudin, S.H",
+     "(tanpa nama)",
+     "(tanpa nama)",
+     "(tanpa nama)",
+     "Jl. RE. Martadinata",
+     "Jl. RE. Martadinata",
+     "Jl. RE. Martadinata",
+     "Jl. RE. Martadinata",
+     "Jl. Zainal Zakse",
+     "Jl. Zainal Zakse",
+     "Jl. Jenderal A. Yani"
+    ],
+    "jarak_m": 1802.1,
+    "menit": 3.924,
+    "diekspansi": 27,
+    "dibangkitkan": 28,
+    "frontier_maks": 4,
+    "waktu_ms": 0.0168
+   },
+   {
+    "algoritma": "A*",
+    "jalur": [
+     "N01",
+     "N28",
+     "N27",
+     "N19",
+     "N18",
+     "N13",
+     "N14",
+     "N17",
+     "N21",
+     "N23",
+     "N25",
+     "N24",
+     "N22",
+     "N02"
+    ],
+    "jalan": [
+     "Jl. R. Syamsudin, S.H",
+     "Jl. R. Syamsudin, S.H",
+     "Jl. R. Syamsudin, S.H",
+     "(tanpa nama)",
+     "(tanpa nama)",
+     "(tanpa nama)",
+     "Jl. RE. Martadinata",
+     "Jl. RE. Martadinata",
+     "Jl. RE. Martadinata",
+     "Jl. RE. Martadinata",
+     "Jl. Zainal Zakse",
+     "Jl. Zainal Zakse",
+     "Jl. Jenderal A. Yani"
+    ],
+    "jarak_m": 1802.1,
+    "menit": 3.924,
+    "diekspansi": 22,
+    "dibangkitkan": 25,
+    "frontier_maks": 5,
+    "waktu_ms": 0.0682
+   }
+  ]
+ }
+}
